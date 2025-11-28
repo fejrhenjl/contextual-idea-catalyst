@@ -1,0 +1,7 @@
+{
+  "name": "Contextual Idea Catalyst",
+  "description": "A multimodal creative assistant that generates hyper-contextual ideas by analyzing your physical environment and constraints.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
